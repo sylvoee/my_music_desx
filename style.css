@@ -1,0 +1,13 @@
+#wrapper{
+ 
+    height: 100vh;
+}
+
+#player-area{
+   font-size: 13px;
+
+}
+
+.control-btn button{
+    width:5%;
+}

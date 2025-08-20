@@ -1,0 +1,21 @@
+{
+  "name": "musix-ply",
+  "version": "1.0.0",
+  "description": "This is a video and audio player",
+  "main": "main.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electronmon ."
+  },
+  "author": "Sylvester",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^36.4.0"
+  },
+  "devDependencies": {
+    "electronmon": "^2.0.3"
+  }
+}
